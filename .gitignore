@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+.next/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Local editor/OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Local scratch/config
+.codex
+.codex-*
+
+# Backup files
+*.bak
+*.bak.*
+*.backup
+*.backup.*
+
+# Runtime data
+uploads/
